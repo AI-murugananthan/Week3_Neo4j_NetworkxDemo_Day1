@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d2" for="edge" attr.name="source" attr.type="string" />
+  <key id="d1" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="Elon Musk">
+      <data key="d0">Person</data>
+    </node>
+    <node id="Tesla">
+      <data key="d0">Company</data>
+    </node>
+    <node id="Spacex">
+      <data key="d0">Company</data>
+    </node>
+    <node id="Electric Vehicles">
+      <data key="d0">Product</data>
+    </node>
+    <node id="Rockets">
+      <data key="d0">Product</data>
+    </node>
+    <node id="Artificial Intelligence">
+      <data key="d0">Concept</data>
+    </node>
+    <edge source="Elon Musk" target="Tesla" id="0">
+      <data key="d1">FOUNDED</data>
+      <data key="d2">company_notes.txt</data>
+    </edge>
+    <edge source="Elon Musk" target="Spacex" id="0">
+      <data key="d1">FOUNDED</data>
+      <data key="d2">company_notes.txt</data>
+    </edge>
+    <edge source="Elon Musk" target="Artificial Intelligence" id="0">
+      <data key="d1">INTERESTED_IN</data>
+      <data key="d2">company_notes.txt</data>
+    </edge>
+    <edge source="Tesla" target="Electric Vehicles" id="0">
+      <data key="d1">PRODUCES</data>
+      <data key="d2">company_notes.txt</data>
+    </edge>
+    <edge source="Spacex" target="Rockets" id="0">
+      <data key="d1">DEVELOPS</data>
+      <data key="d2">company_notes.txt</data>
+    </edge>
+  </graph>
+</graphml>
