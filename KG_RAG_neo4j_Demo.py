@@ -1,3 +1,6 @@
+import os
+import re
+import sys
 from pathlib import Path
 from os import environ
 
@@ -12,7 +15,10 @@ from langchain_neo4j.graph_transformers.llm import LLMGraphTransformer
 from langchain_neo4j import Neo4jGraph, GraphCypherQAChain
 from langchain_core.prompts import PromptTemplate
 
-
+import certifi
+# certifi provides a reliable, cross-platform CA bundle.
+if sys.platform == "win32":
+    os.environ.setdefault("SSL_CERT_FILE", certifi.where())
 # ------------------------------------------------
 # STEP 1: Load environment variables
 # ------------------------------------------------
